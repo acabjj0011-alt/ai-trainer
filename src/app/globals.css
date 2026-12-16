@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+:root {
+  --bg-page: #f7f6f2;
+  --bg-surface: #ffffff;
+  --bg-subtle: #efede7;
+  --border-hairline: #e2dfd7;
+  --border-strong: #c9c4b8;
+  --text-primary: #14181f;
+  --text-secondary: #4e5664;
+  --text-muted: #768090;
+  --accent: #1d4ed8;
+  --accent-hover: #1e40af;
+  --accent-soft: #eff6ff;
+  --teal: #0f766e;
+  --teal-soft: #f0fdfa;
+  --warn: #b45309;
+  --danger: #b91c1c;
+}
+
+.dark {
+  --bg-page: #0d1117;
+  --bg-surface: #151b23;
+  --bg-subtle: #1c2430;
+  --border-hairline: #28313e;
+  --border-strong: #394557;
+  --text-primary: #f0f3f6;
+  --text-secondary: #a4b0c0;
+  --text-muted: #727f92;
+  --accent: #3b82f6;
+  --accent-hover: #60a5fa;
+  --accent-soft: #172554;
+  --teal: #14b8a6;
+  --teal-soft: #042f2e;
+  --warn: #f59e0b;
+  --danger: #f87171;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+code,
+pre,
+.font-mono {
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+}

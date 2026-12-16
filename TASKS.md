@@ -13,10 +13,10 @@
 ---
 
 ## Шаг 2 — Каркас Next.js, дизайн-система (светлая/тёмная темы) и схема БД (Neon + Drizzle)
-- [ ] **2.1** Инициализировать Next.js (App Router, TypeScript, Tailwind CSS) и установить зависимости (`drizzle-orm`, `@neondatabase/serverless`, `@google/genai`, `groq-sdk`, `jose`, `lucide-react`).
-- [ ] **2.2** Настроить светлую и тёмную темы, навигацию, типографику и базовый layout без шаблонного AI-дизайна.
-- [ ] **2.3** Реализовать `src/db/schema.ts`, `src/db/index.ts`, `src/db/seed.ts` и проверить подключение/миграции (`drizzle-kit`).
-- [ ] **2.4** Реализовать авторизацию (`/api/auth/*`, `/auth`, `/profile`) с сохранением сессии и прогресса.
+- [x] **2.1** Инициализировать Next.js (App Router, TypeScript, Tailwind CSS) и установить зависимости (`drizzle-orm`, `@neondatabase/serverless`, `@google/genai`, `groq-sdk`, `jose`, `lucide-react`).
+- [x] **2.2** Настроить светлую и тёмную темы, навигацию, типографику и базовый layout без шаблонного AI-дизайна.
+- [x] **2.3** Реализовать `src/db/schema.ts`, `src/db/index.ts`, `src/db/seed.ts` и проверить подключение/миграции (`drizzle-kit`).
+- [x] **2.4** Реализовать авторизацию (`/api/auth/*`, `/auth`, `/profile`) с сохранением сессии и прогресса.
 
 ## Шаг 3 — AI-движок и ядро тренировок
 - [ ] **3.1** Реализовать серверный AI-клиент (`src/lib/ai/client.ts`) на базе Gemini + резервный Groq со строгим JSON-выводом и сохранением контекста.
